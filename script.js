@@ -41,7 +41,7 @@ const projectCards = document.querySelectorAll(".projects-grid .project-card");
 if (projectFilters.length && projectCards.length) {
   projectCards.forEach((card) => {
     const cardText = card.textContent.toLowerCase();
-    const categories = [];
+    const categories = ["all"];
 
     if (cardText.includes("pcb design")) {
       categories.push("pcb");
@@ -73,7 +73,7 @@ if (projectFilters.length && projectCards.length) {
       });
 
       projectCards.forEach((card) => {
-        card.hidden = selectedFilter !== "all" && !card.dataset.categories.split(" ").includes(selectedFilter);
+        card.hidden = !card.dataset.categories.split(" ").includes(selectedFilter);
       });
     });
   });
