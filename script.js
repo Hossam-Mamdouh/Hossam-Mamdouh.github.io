@@ -48,13 +48,16 @@ if (projectFilters.length && projectCards.length) {
     }
 
     if (
-      cardText.includes("embedded systems") ||
-      cardText.includes("arduino") ||
-      cardText.includes("esp32") ||
-      cardText.includes("stm32") ||
-      cardText.includes("iot") ||
-      cardText.includes("automation") ||
-      cardText.includes("sensors")
+      !cardText.includes("pcb") &&
+      (
+        cardText.includes("embedded systems") ||
+        cardText.includes("arduino") ||
+        cardText.includes("esp32") ||
+        cardText.includes("stm32") ||
+        cardText.includes("iot") ||
+        cardText.includes("automation") ||
+        cardText.includes("sensor")
+      )
     ) {
       categories.push("embedded");
     }
