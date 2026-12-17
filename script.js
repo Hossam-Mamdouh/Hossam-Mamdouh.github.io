@@ -34,3 +34,47 @@ if (!("IntersectionObserver" in window)) {
     revealObserver.observe(element);
   });
 }
+
+const projectFilters = document.querySelectorAll(".project-filter-button");
+const projectCards = document.querySelectorAll(".projects-grid .project-card");
+
+if (projectFilters.length && projectCards.length) {
+  projectCards.forEach((card) => {
+    const cardText = card.textContent.toLowerCase();
+    const categories = [];
+
+    if (cardText.includes("pcb design")) {
+      categories.push("pcb");
+    }
+
+    if (
+      cardText.includes("embedded systems") ||
+      cardText.includes("arduino") ||
+      cardText.includes("esp32") ||
+      cardText.includes("stm32") ||
+      cardText.includes("iot") ||
+      cardText.includes("automation") ||
+      cardText.includes("sensors")
+    ) {
+      categories.push("embedded");
+    }
+
+    card.dataset.categories = categories.join(" ");
+  });
+
+  projectFilters.forEach((filterButton) => {
+    filterButton.addEventListener("click", () => {
+      const selectedFilter = filterButton.dataset.filter;
+
+      projectFilters.forEach((button) => {
+        const isActive = button === filterButton;
+        button.classList.toggle("is-active", isActive);
+        button.setAttribute("aria-pressed", String(isActive));
+      });
+
+      projectCards.forEach((card) => {
+        card.hidden = selectedFilter !== "all" && !card.dataset.categories.split(" ").includes(selectedFilter);
+      });
+    });
+  });
+}
