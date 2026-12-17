@@ -81,3 +81,41 @@ if (projectFilters.length && projectCards.length) {
     });
   });
 }
+
+projectCards.forEach((card) => {
+  const title = card.querySelector("h3")?.textContent.trim() || "";
+  const slug = title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  if (!card.dataset.projectUrl) {
+    card.dataset.projectUrl = title === "STM32-based Industrial Motor Controller"
+      ? "projects/stm32-industrial-motor-controller.html"
+      : `projects/project-detail.html?project=${slug}`;
+  }
+
+  card.classList.add("project-card-link");
+  card.setAttribute("tabindex", "0");
+  card.setAttribute("role", "link");
+  card.setAttribute("aria-label", `View complete details for ${title}`);
+
+  if (!card.querySelector(".project-detail-link")) {
+    const detailLink = document.createElement("span");
+    detailLink.className = "project-detail-link";
+    detailLink.innerHTML = 'View project details <span aria-hidden="true">→</span>';
+    card.appendChild(detailLink);
+  }
+
+  const openProject = () => {
+    window.location.href = card.dataset.projectUrl;
+  };
+
+  card.addEventListener("click", openProject);
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openProject();
+    }
+  });
+});
