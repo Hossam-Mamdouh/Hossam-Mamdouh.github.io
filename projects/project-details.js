@@ -3,61 +3,61 @@ const slugify = (value) =>
 
 const projectData = {
   "statement-piece": {
-    category: "Smart Agriculture · Automation",
-    scope: "A full-scale automated growing environment integrating environmental sensing, LED lighting, nutrient delivery, pH/EC control, and operator control.",
-    implementation: "The project is presented as an integrated vertical-farming system rather than a single controller. The engineering scope is organized around crop environment control, nutrient-management workflows, touchscreen operation, and reliable day-to-day automation. Public hardware or firmware documentation should be linked here if released.",
-    validation: "Operational details shown in the portfolio indicate a deployed agricultural system; quantified yield, sensor accuracy, and endurance results should be added from project records.",
-    tools: ["Environmental monitoring", "LED grow lighting", "Nutrient management", "pH/EC monitoring", "Touchscreen control", "Automation"],
+    category: "Smart Agriculture · Touchscreen Control · Embedded Automation",
+    scope: "A full-scale automated vertical-farming system designed to deliver fresh, harvest-ready crops through coordinated environmental, irrigation, lighting, nutrient, cloud, and operator-control functions.",
+    implementation: "Statement Piece integrates a touchscreen operator interface with the growing system's automation modules. The main modules are environmental sensing and monitoring, grow-light scheduling and control, irrigation and water delivery control, nutrient-management and pH/EC monitoring, crop-environment control, cloud connectivity, and the central embedded controller that coordinates the system.",
+    validation: "The integrated system modules operate successfully, supporting healthy plant growth, a good user experience through the touchscreen interface, and cloud connectivity.",
+    tools: ["Touchscreen HMI", "Embedded control", "Environmental sensors", "Grow-light control", "Irrigation control", "Nutrient management", "pH/EC monitoring", "Cloud connectivity", "Automation"],
   },
   "compact-harvest-v3": {
-    category: "Smart Agriculture · Embedded Control",
-    scope: "A compact automated vertical-farming unit for controlled crop cultivation, environmental monitoring, nutrient management, and LED operation.",
-    implementation: "The system integrates growing hardware with control logic for lighting and environmental processes. pH and EC monitoring/control, nutrient delivery, and year-round operating schedules are the major functional areas represented in the project.",
-    validation: "The portfolio documents the implemented system and intended operating functions. Release-specific performance, calibration, and crop-cycle data should come from controlled test records.",
-    tools: ["Compact vertical farming", "Environmental control", "pH/EC control", "Nutrient management", "LED lighting", "IoT"],
+    category: "Smart Agriculture · Compact Vertical Farming · IoT",
+    scope: "Compact Harvest V3 is a compact vertical-farming unit that creates a controlled environment for automated crop cultivation. It combines environmental sensing and monitoring, precision water and irrigation management, nutrient dosing and pH/EC control, programmable grow-light operation, extraction and cooling for climate management, and a local control/display interface. Remote/cloud connectivity supports configuration, monitoring, and reporting of the system's operating status.",
+    implementation: "Compact Harvest V3 combines an embedded control unit with internal and external environmental sensing, RS-485 pH/EC and water-quality sensing, scheduled lighting, irrigation control, nutrient dosing, circulation/mixing, extraction and cooling modules. The system uses 12 V pumps for irrigation, EC dosing, pH dosing, and mixing, plus MOSFET/relay outputs for dosing, lighting and irrigation and SSR-controlled extraction/cooling loads. A local 2.13-inch e-paper display provides on-unit status, while Wi-Fi/cloud/API connectivity supports remote configuration and system reporting.",
+    validation: "Compact Harvest V3 was validated as an integrated operating system. Its sensing, irrigation, nutrient dosing, pH/EC management, grow-light control, climate-control modules, local status display, and cloud connectivity operate as expected together.",
+    tools: ["ESP32", "Internal/external BME680", "RS-485 pH/EC sensor", "2.13-inch e-paper display", "12 V pumps", "Dosing control", "Irrigation", "Lighting control", "Extraction fan", "Cooling system", "Wi-Fi/cloud API"],
   },
   "harvest-box-v3": {
-    category: "Smart Agriculture · Automation",
-    scope: "An enclosed automated vertical-farming cabinet using LED lighting, nutrient control, pH/EC monitoring, and environmental management.",
-    implementation: "The cabinet design brings sensors, actuators, nutrient systems, and the control interface into a compact enclosed installation. The primary engineering concern is maintaining repeatable growing conditions in a constrained cabinet.",
-    validation: "The implemented cabinet is documented in the portfolio. Add measured temperature/humidity stability, nutrient-control accuracy, and crop-cycle results from project records.",
-    tools: ["Vertical farming", "Environmental control", "Nutrient dosing", "pH/EC monitoring", "Touchscreen interface", "Automation"],
+    category: "Smart Agriculture · Enclosed Vertical Farming · IoT",
+    scope: "Harvest Box V3 is an enclosed automated vertical-farming cabinet designed to maintain stable growing conditions for consistent crop production in a compact installation. It integrates environmental monitoring, water and irrigation management, nutrient dosing and pH/EC control, programmable lighting, climate control, and remote/cloud operation.",
+    implementation: "The system combines an ESP32-based control unit with internal and external environmental sensing, pH and EC monitoring, water-temperature sensing, dosing and irrigation pumps, mixer circulation, relay-controlled grow lighting and 12 V climate loads, extraction/cooling control, and cloud/API connectivity for configuration and monitoring.",
+    validation: "All integrated system modules operate as expected. Its sensing, irrigation, nutrient dosing, pH/EC management, grow-light control, climate-control modules, and cloud connectivity operate successfully as an integrated farming system.",
+    tools: ["ESP32", "Environmental sensors", "pH/EC sensing", "Water temperature sensing", "Nutrient dosing pumps", "Irrigation and mixer pumps", "Grow-light control", "Extraction and cooling", "Wi-Fi/cloud API", "Automation"],
   },
   "harvest-box-v2": {
-    category: "Smart Agriculture · Control",
-    scope: "A compact enclosed crop-production system combining environmental control, nutrient management, LED lighting, and pH/EC monitoring.",
-    implementation: "The V2 system uses an enclosed cabinet architecture to automate essential crop-care processes. Controller and actuator integration are coordinated around the cabinet's lighting, nutrient, and environmental subsystems.",
-    validation: "Portfolio documentation establishes the implemented system scope. V2-specific test and crop-production records would provide stronger validation.",
-    tools: ["Cabinet automation", "Environmental sensors", "LED lighting", "Nutrient management", "pH/EC"],
+    category: "Smart Agriculture · Enclosed Vertical Farming · IoT",
+    scope: "Harvest Box V2 is an enclosed automated vertical-farming cabinet designed to maintain controlled growing conditions for reliable crop production in a compact space. It combines environmental monitoring, irrigation and water management, nutrient dosing and pH/EC control, programmable lighting, extraction and cooling support, and remote/cloud operation.",
+    implementation: "The system uses an ESP32-WROOM-DA Module 38-pin controller with a pH/EC RS-485 combo sensor, internal and external BME680 temperature/humidity sensors, and MOSFET/SSR outputs for the growing loads. MOSFET outputs are assigned to EC dosing 1, EC dosing 2, irrigation, pH dosing, and lighting; SSR outputs control extraction and the cooling system. 12 V pumps provide EC dosing 1, EC dosing 2, irrigation, pH dosing, and nutrient/water mixing. The controller initializes all modules and Wi-Fi, retrieves stored and server configuration, onboard the unit to the server, submits sensor readings and output status, and applies threshold-based control for cooling, extraction, pH dosing and EC dosing.",
+    validation: "All integrated system modules operate as expected, including sensing and monitoring, irrigation and water management, nutrient dosing and pH/EC control, grow-light operation, extraction/cooling climate control, and cloud connectivity.",
+    tools: ["ESP32-WROOM-DA", "RS-485 pH/EC combo sensor", "Internal/external BME680", "EC/pH dosing MOSFETs", "Irrigation MOSFET", "Lighting MOSFET", "Extraction SSR", "Cooling SSR", "12 V pumps", "Mixer pump", "Wi-Fi/cloud API"],
   },
   "compact-harvest-v2": {
-    category: "Smart Agriculture · Embedded Systems",
-    scope: "A compact controlled-environment farming system designed for automated lighting, nutrient delivery, pH/EC monitoring, and environmental management.",
-    implementation: "The project combines physical growing hardware with control logic and monitoring functions in a smaller footprint. The key integration areas are climate, nutrient, and lighting automation.",
-    validation: "Implementation scope is documented by the portfolio. Release or revision-specific test measurements have not been provided in the repository inventory.",
-    tools: ["Controlled environment", "Sensors", "Nutrient control", "pH/EC", "LED lighting", "Automation"],
+    category: "Smart Agriculture · Compact Vertical Farming · IoT",
+    scope: "Compact Harvest V2 is a compact automated controlled-environment farming system designed for efficient crop cultivation in a smaller footprint. It integrates environmental monitoring, irrigation and water management, nutrient dosing and pH/EC control, programmable grow lighting, extraction/cooling climate control, and remote/cloud operation.",
+    implementation: "The system uses an ESP32-WROOM-DA Module 38-pin controller with an RS-485 pH/EC combo sensor and internal and external BME680 temperature/humidity sensors. MOSFET outputs control EC dosing 1, EC dosing 2, irrigation, pH dosing, and grow lighting, while SSR outputs control extraction and cooling. 12 V pumps provide EC dosing 1, EC dosing 2, irrigation, pH dosing, and mixing. The controller initializes modules and Wi-Fi, retrieves stored/server configuration, onboard the unit to the server, submits readings and output status, and applies threshold-based environmental, pH and EC control logic.",
+    validation: "All integrated system modules operate as expected, including sensing and monitoring, irrigation and water management, nutrient dosing and pH/EC control, grow-light operation, extraction/cooling climate control, and cloud connectivity.",
+    tools: ["ESP32-WROOM-DA", "RS-485 pH/EC combo sensor", "Internal/external BME680", "EC/pH dosing MOSFETs", "Irrigation MOSFET", "Lighting MOSFET", "Extraction SSR", "Cooling SSR", "12 V pumps", "Mixer pump", "Wi-Fi/cloud API"],
   },
   "bloom-line": {
-    category: "Indoor Farming · Automation",
-    scope: "A space-efficient indoor farming installation integrating LED lighting and nutrient-management support for continuous crop growth.",
-    implementation: "Bloom Line is an installation-oriented project focused on line/layout efficiency and controlled plant growth rather than a compact cabinet. Its portfolio scope emphasizes LED and nutrient management.",
-    validation: "No public repository or quantified installation test report was identified. Final deployed specifications and operating results should be added when available.",
-    tools: ["Indoor farming", "LED grow lighting", "Nutrient management", "Automation"],
+    category: "Indoor Farming · Automated Growing Installation",
+    scope: "Bloom Line is a space-efficient indoor farming installation designed for continuous controlled crop growth. Irrigation and grow lighting operate on configured time schedules, without cooling or fan modules.",
+    implementation: "The system is based around scheduled irrigation and grow-light operation. It does not include environmental sensing, pH/EC control, nutrient dosing, ESP32 control, or Wi-Fi/cloud operation.",
+    validation: "All installed modules operate as expected, with time-based irrigation and grow-light operation functioning successfully.",
+    tools: ["Time-based irrigation", "Time-based grow-light control", "Automation"],
   },
-  "water-level-monitoring-and-control-pcb": {
-    category: "Industrial Electronics · PCB",
-    scope: "A custom ESP32 PCB for tank-level monitoring and pump or valve control with local output and indication.",
-    implementation: "The repository-backed design uses an ESP32 platform, LCD output, buzzer and LEDs, and relay integration. Field wiring and relay loads should be treated according to the board schematic, isolation, and protection requirements.",
-    validation: "Repository documentation describes the hardware and firmware/build workflow. Refer to [Water_Level_Indicator](https://github.com/Hossam-Mamdouh/Water_Level_Indicator) for source and release artifacts.",
-    tools: ["ESP32", "Ultrasonic sensing", "Relay control", "LCD", "PCB Layout", "Arduino/PlatformIO"],
+  "water-level-monitoring-and-control": {
+    category: "Tank Monitoring · Industrial Electronics · IoT",
+    scope: "Water Level Monitoring and Control is an embedded tank-management system built around an ESP32 and a custom control PCB. It continuously measures tank water depth with an ultrasonic sensor, converts the measured distance into usable tank level and volume information, provides local operational feedback, supports manual and automatic pump operation, and synchronizes system status with Arduino IoT Cloud.",
+    implementation: "Hardware implementation is centered on an ESP32 DevKit V1 and a custom PCB with ultrasonic sensing, local indication and control interfaces, relay driving for pump/valve loads, and power and operational-status circuitry. The system uses an ultrasonic trigger/echo interface, 10%–100% LED level indication, a 20×4 I2C LCD for setup and operating messages, push buttons for configuration and manual control, and a buzzer for critical-level alerts. The embedded firmware is implemented in Arduino/C++ under PlatformIO and includes device initialization, ultrasonic pulse timing and distance calculation, tank sensor-height and capacity configuration, water-level percentage and gallon-volume calculations, LED and LCD updates, pump relay control, manual/automatic mode handling, button/debounce interaction, low/high-level alarms, serial diagnostics, and Arduino IoT Cloud properties for remote monitoring/control. The repository includes the PCB design/artwork views, PlatformIO configuration, source firmware, CI/CD workflow, and packaged release binaries for deployment.",
+    validation: "The project was assembled and commissioned as an integrated ESP32, PCB, ultrasonic sensing and pump-control system. Testing covered the embedded startup/configuration flow, ultrasonic distance acquisition and tank-level conversion, LCD and LED indication, push-button and manual-pump operation, relay and buzzer behavior, critical low/high-level alerts, automatic/manual operating modes, Arduino IoT Cloud synchronization, and the complete built firmware workflow. System modules were verified to operate together as expected; final commissioning should be repeated for the installed tank geometry, sensor mounting, relay load, supply, and alert thresholds.",
+    tools: ["ESP32 DevKit V1", "Custom embedded control PCB", "Ultrasonic ranging", "Tank geometry calibration", "Arduino/C++ firmware", "PlatformIO", "20×4 I2C LCD", "Push-button HMI", "LED level indication", "Relay/pump driver", "Buzzer alarms", "Arduino IoT Cloud", "Serial diagnostics", "GitHub Actions CI/CD"],
     repository: "https://github.com/Hossam-Mamdouh/Water_Level_Indicator",
   },
   "iot-based-ecg-monitoring-system": {
     category: "Medical Electronics · IoT",
-    scope: "An ESP32 and AD8232-based ECG acquisition setup intended for real-time signal capture and connected-health observation workflows.",
-    implementation: "The repository implementation uses an ESP32 DOIT DevKit V1 (or compatible), an ECG sensor module such as AD8232, and three electrodes. ECG output is read on analog pin A0; lead-off positive and negative detection are assigned to digital pins 18 and 19. Firmware streams measurements to Arduino IoT Cloud for remote dashboard visualization.",
-    validation: "Repository documents real-time acquisition, lead-disconnection detection, cloud transport, and dashboard data. It is an electronics monitoring prototype rather than a certified medical device; diagnostic, clinical, and patient-safety validation would require additional evidence.",
-    tools: ["ESP32", "AD8232", "ECG signal acquisition", "Arduino IoT Cloud", "Lead-off detection", "Signal conditioning"],
+    scope: "IoT-Based ECG Monitoring System is an embedded, cloud-connected cardiac signal-monitoring prototype built to acquire a single-channel ECG waveform, detect electrode/lead disconnection, present readings locally through serial output and remotely through Arduino IoT Cloud.",
+    implementation: "The system uses an ESP32 DOIT DevKit V1 (or compatible), an AD8232-class ECG front-end module and three electrodes to provide analog cardiac-signal acquisition. The ESP32 reads the ECG analog output on A0 and monitors the AD8232 lead-off outputs on digital pins 18 and 19. Arduino/C++ PlatformIO firmware initializes serial diagnostics and Arduino IoT Cloud, updates the cloud connection regularly, publishes the ECG_Value cloud property, detects lead-off conditions, sets the reported value to zero, and prints a lead-disconnection marker. The repository includes schematic diagrams and project photos documenting the wiring and assembled prototype.",
+    validation: "The project was assembled and commissioned as an ESP32/ECG acquisition prototype. Functional verification covers analog ECG acquisition on A0, lead-off detection from both LO+ and LO− outputs, cloud updates and dashboard transmission, serial waveform/value monitoring, and disconnect handling. The repository presents a real-time monitoring/electronics prototype; it is not a certified medical device and should not be used for diagnosis or patient-safety decisions without formal clinical, filtering, sampling, EMC, isolation and safety validation.",
+    tools: ["ESP32 DOIT DevKit V1", "AD8232 ECG front end", "Three electrodes", "Analog ECG acquisition", "Lead-off detection", "Arduino/C++ firmware", "PlatformIO", "Arduino IoT Cloud", "Serial monitoring", "Schematic and prototype PCB/wiring"],
     repository: "https://github.com/Hossam-Mamdouh/ECG_Monitoring",
   },
   "medication-monitoring-system": {
@@ -180,8 +180,8 @@ const projectRecords = {
   "harvest-box-v2": ["Harvest Box V2", "An enclosed vertical farming system that automates essential crop-care processes in a compact cabinet, combining LED lighting, nutrient management, pH and EC monitoring, and environmental control to deliver healthy, fresh, harvest-ready produce.", "Harvest_Box_V2.jpg", "Harvest Box V2 automated vertical farming unit", ["Smart Agriculture", "Automation", "IoT"]],
   "compact-harvest-v2": ["Compact Harvest V2", "A compact automated farming system that creates a controlled environment for efficient crop cultivation, combining LED lighting, nutrient management, pH and EC monitoring, and environmental control to support healthy, fresh, harvest-ready produce.", "Compact_Harvest_V2.jpg", "Compact Harvest V2 automated vertical farming unit", ["Smart Agriculture", "Automation", "IoT"]],
   "bloom-line": ["Bloom Line", "A space-efficient indoor farming installation that integrates LED lighting and nutrient management to support healthy plants and continuous, harvest-ready growth.", "Bloom_Line.jpg", "Bloom Line indoor vertical farming installation", ["Smart Agriculture", "Automation", "IoT"]],
-  "water-level-monitoring-and-control-pcb": ["Water Level Monitoring and Control PCB", "Designed a custom ESP32-based PCB to monitor water level and control pump or valve behavior, with LCD output, buzzer, LEDs, and relay integration for operational feedback.", "Water_Level_Indicator.png", "Water Level Monitoring and Control PCB", ["ESP32", "PCB Layout", "Relay Control"]],
-  "iot-based-ecg-monitoring-system": ["IoT-Based ECG Monitoring System", "Developed a real-time ECG monitoring setup using ESP32 and AD8232 to capture bio-signals and support remote observation and future connected-health workflows.", "ECG_Monitoring_System.png", "IoT-Based ECG Monitoring System", ["Medical Electronics", "Signal Capture", "IoT"]],
+  "water-level-monitoring-and-control": ["Water Level Monitoring and Control", "An embedded tank-management system built around an ESP32 and custom control PCB. It measures water depth with an ultrasonic sensor, converts readings into tank level and volume information, provides LCD and LED feedback, supports manual and automatic pump operation, includes buzzer alerts, and connects to Arduino IoT Cloud.", "Water_Level_Indicator.png", "Water Level Monitoring and Control", ["ESP32", "Custom PCB", "Ultrasonic sensing", "Pump control", "LCD/LED indication", "Arduino IoT Cloud"]],
+  "iot-based-ecg-monitoring-system": ["IoT-Based ECG Monitoring System", "An embedded, cloud-connected single-channel ECG monitoring prototype using an ESP32 and AD8232-based acquisition front end. It measures ECG signals, detects lead disconnection, provides serial monitoring, and publishes readings to Arduino IoT Cloud.", "ECG_Monitoring_System.png", "IoT-Based ECG Monitoring System", ["ESP32", "AD8232", "ECG acquisition", "Lead-off detection", "Arduino IoT Cloud"]],
   "medication-monitoring-system": ["Medication Monitoring System", "A medication monitoring system for patients and elderly users that combines an Arduino Uno WiFi controller, sensors for pill removal, servo motors for dispensing, and a user interface for monitoring and alerts.", "Medication_Monitoring_System.png", "Medication Monitoring System", ["Medical Electronics", "IoT"]],
   "hand-gesture-controlled-car": ["Hand Gesture Controlled Car", "Combined a glove-mounted accelerometer, Arduino Pro Mini, RF communication, L298N motor driving, and ultrasonic sensing to create a gesture-based assistive control vehicle.", "Hand_Gesture_Controlled_Car.png", "Hand Gesture Controlled Car", ["Arduino Pro Mini", "RF Wireless", "Ultrasonic Sensor"]],
   "automated-solar-panel-cleaner-system": ["Automated Solar Panel Cleaner System", "An automated solar panel cleaning system using an Arduino Uno, DC motors, an L298N motor driver, and IR/RF control to remove dust and debris without manual intervention.", "Solar_Panel_Cleaner.png", "Automated Solar Panel Cleaner System", ["Arduino Uno", "DC Motors", "L298N Motor Driver", "IR Transceiver", "Automation"]],
@@ -213,7 +213,10 @@ function loadProject() {
     return;
   }
 
-  const record = projectRecords[requestedSlug];
+  const normalizedSlug = requestedSlug === "water-level-monitoring-and-control-pcb"
+    ? "water-level-monitoring-and-control"
+    : requestedSlug;
+  const record = projectRecords[normalizedSlug];
   if (!record) {
     setText("project-title", "Project not found");
     setText("project-summary", "The selected project could not be found.");
@@ -221,7 +224,7 @@ function loadProject() {
   }
 
   const [title, portfolioSummary, imageFile, imageAlt, cardTags] = record;
-  const details = projectData[requestedSlug] || {
+  const details = projectData[normalizedSlug] || {
     category: cardTags.slice(0, 2).join(" · ") || "Engineering Project",
     scope: portfolioSummary,
     implementation: "The portfolio summary establishes the project scope. Detailed architecture, schematic, firmware, and test documentation should be added from the project source.",
@@ -232,7 +235,7 @@ function loadProject() {
   setText("project-title", title);
   setText("project-summary", portfolioSummary);
   setText("project-category", details.category);
-  setText("project-overview", portfolioSummary);
+  setText("project-overview", details.scope);
   setText("project-scope", details.scope);
   setText("project-implementation", details.implementation);
   setText("project-validation", details.validation);
