@@ -90,9 +90,7 @@ projectCards.forEach((card) => {
     .replace(/^-|-$/g, "");
 
   if (!card.dataset.projectUrl) {
-    card.dataset.projectUrl = title === "STM32-based Industrial Motor Controller"
-      ? "projects/stm32-industrial-motor-controller.html"
-      : `projects/project-detail.html?project=${slug}`;
+    card.dataset.projectUrl = `projects/project-detail.html?project=${slug}`;
   }
 
   card.classList.add("project-card-link");
