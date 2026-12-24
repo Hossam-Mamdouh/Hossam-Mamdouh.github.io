@@ -51,24 +51,52 @@ The smart-agriculture projects span greenhouse climate monitoring and control, p
 
 ## Tech Stack
 
-- **Languages:** HTML5, CSS3, vanilla JavaScript (ES6+)
-- **Fonts:** Space Grotesk, Manrope (Google Fonts)
-- **Microcontrollers covered:** AVR, PIC, 8051, STM32 / ARM Cortex-M, MSP430, ESP32, Arduino
-- **PCB tools covered:** Altium Designer, KiCad, EasyEDA, Eagle
+### Portfolio Website
+
+- **Structure and styling:** HTML5, CSS3
+- **Client-side behavior:** Vanilla JavaScript (ES6+)
+- **Typography:** Space Grotesk and Manrope via Google Fonts
+- **Hosting:** GitHub Pages
+- **Dependencies:** No front-end framework or build step
+
+### Embedded Systems and Firmware
+
+- **Languages:** C, C++, Embedded C
+- **Microcontrollers and platforms:** ESP32, STM32 / ARM Cortex-M, AVR, PIC, 8051, MSP430, Arduino
+- **Firmware capabilities:** Sensor and actuator integration, embedded data acquisition, automation and control, OTA firmware updates
+
+### Connectivity and Interfaces
+
+- **Industrial communication:** RS-485, Modbus RTU
+- **Wireless and cloud:** Wi-Fi, backend/cloud connectivity, remote monitoring and configuration
+- **Hardware interfaces represented across projects:** TFT and e-paper displays, operator buttons and switches, relay/SSR outputs, MOSFET-driven loads, VFD control, environmental sensors, and dosing/irrigation pumps
+
+### PCB and Hardware Design
+
+- **PCB design tools:** Altium Designer, KiCad, EasyEDA, Eagle
+- **Engineering work:** Schematic capture, PCB layout, power distribution, peripheral interfacing, hardware integration, and system validation
+
 
 ## File Structure
 
 ```
-index.html
-about.html
-services.html
-portfolio.html
-contact.html
-styles.css        # Shared design system and responsive layout
-script.js         # Mobile nav toggle and IntersectionObserver scroll-reveal
-favicon.svg       # SVG site icon
-images/           # Project and service images
+.
+├── README.md
+├── index.html                    # Home page
+├── about.html                    # Profile, background, and skills
+├── services.html                 # Engineering services
+├── portfolio.html                # Project gallery and project cards
+├── contact.html                  # Contact information and profiles
+├── styles.css                    # Shared styles and responsive layout
+├── script.js                     # Navigation and scroll-reveal behavior
+├── favicon.svg                   # Site icon
+├── images/                       # Project, service, and profile images
+└── projects/
+    ├── project-detail.html       # Reusable project details page
+    └── project-details.js        # Project descriptions, tools, and image records
 ```
+
+Project images are stored in `images/`. Project detail content is maintained in `projects/project-details.js`, while `portfolio.html` contains the project gallery cards.
 
 ## Run
 
