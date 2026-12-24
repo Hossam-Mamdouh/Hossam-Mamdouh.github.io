@@ -2,6 +2,13 @@ const slugify = (value) =>
     value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const projectData = {
+  "climatesync": {
+    category: "Industrial IoT · Climate Monitoring · Smart Agriculture",
+    scope: "An industrial IoT climate-monitoring system designed for greenhouse and controlled-environment agriculture. ClimateSync provides comprehensive environmental monitoring through multiple integrated sensors, measuring temperature, relative humidity, CO₂ concentration, atmospheric pressure, and light intensity. It supports standalone operation or integration with the Climate Control System through an RS-485 Modbus RTU industrial communication interface.",
+    implementation: "Developed the embedded environmental data acquisition and monitoring functionality, integrating five environmental sensing parameters into a unified monitoring system. Implemented sensor data processing and RS-485 Modbus RTU communication for reliable industrial connectivity. Designed the system to support standalone operation and integration with centralized control systems and Geneina's agricultural monitoring ecosystem. Contributed to system integration and functional validation, including the industrial sensor enclosure and environmental protection.",
+    validation: "Delivered an integrated climate-monitoring solution capable of measuring five key environmental parameters and communicating through an industrial RS-485 Modbus RTU interface, supporting greenhouse monitoring and controlled-environment agriculture.",
+    tools: ["Embedded Systems", "Environmental Sensors", "RS-485", "Modbus RTU", "Industrial IoT", "Climate Monitoring"],
+  },
   "climate-control" : {
     category : "Smart Agriculture · Greenhouse Automation · Industrial IoT",
     scope :
@@ -369,6 +376,16 @@ const
               "AC SSR outputs", "TFT interface", "Wi-Fi / OTA"
             ]
           ],
+          "climatesync" : [
+            "ClimateSync",
+            "An industrial IoT climate-monitoring system measuring temperature, humidity, CO₂, atmospheric pressure, and light intensity, with RS-485 Modbus RTU connectivity for greenhouse monitoring and centralized control integration.",
+            "ClimateSync.jpg",
+            "ClimateSync – Industrial IoT Climate Monitoring System",
+            [
+              "Industrial IoT", "Environmental Monitoring", "RS-485",
+              "Modbus RTU", "Greenhouse"
+            ],
+          ],
           "stm32-based-industrial-motor-controller" : [
             "STM32-based Industrial Motor Controller",
             "An STM32-based industrial motor controller featuring servo motor control with encoder feedback, two DC motor channels with limit switches, and 24V relay outputs. Includes isolated RS485 communication, isolated relay power supply, USB-C connectivity, SWD programming/debugging, and integrated power management.",
@@ -437,8 +454,8 @@ const
           ],
           "medication-monitoring-system" : [
             "Medication Monitoring System",
-            "An embedded smart pill-box prototype with keypad setup, RTC-based medication schedules, LCD/buzzer reminders, servo-operated compartments, IR-assisted medication detection and take-confirmation.",
-            "Medication_Monitoring_System.png", "Medication Monitoring System",
+            "An embedded smart pill-box prototype with keypad setup, RTC-based medication schedules, LCD/buzzer reminders, servo-operated compartments, IR-assisted medication detection and take-confirmation.", "Medication_Monitoring_System.png",
+            "Medication Monitoring System",
             [
               "Arduino", "Keypad", "RTC", "Servo compartments", "IR sensors",
               "Medication alerts"
